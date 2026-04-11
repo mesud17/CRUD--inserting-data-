@@ -8,9 +8,9 @@ app.use(express.json());
 // Create MySQL connection
 const connection = mysql.createConnection({
   host: "localhost",
-  user: "app-user",
-  password: "app-user-password",
-  database: "mydb",
+  user: "your-username",
+  password: "your-password",
+  database: "your-database-name",
 });
 
 connection.connect((err) => {
