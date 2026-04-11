@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APPle-management</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+<form id="mainForm" action="http://localhost:1234/inserte-app-info" method="post">
+
+    <div class="step" id="step1">
+        <h2>Product Info</h2>
+        <input type="text" name="product_name" placeholder="Product Name" required>
+        <input type="url" name="product_url" placeholder="Product URL" required>
+        <button type="button" class="btn" >Next</button>
+    </div>
+
+    <div class="step" id="step2">
+        <h2>Description</h2>
+        <textarea name="Product_brief_description" placeholder="Brief Description"></textarea>
+        <textarea name="Product_description" placeholder="Full Description"></textarea>
+        <input type="url" name="Product_img" placeholder="Image URL">
+        <input type="url" name="Product_link" placeholder="Product Link">
+        <button type="button" class="btn">Next</button>
+    </div>
+
+    <div class="step" id="step3">
+        <h2>Step 3 - Price Info</h2>
+        <input type="text" name="Starting_price" placeholder="Starting Price">
+        <input type="text" name="Price_range" placeholder="Price Range">
+        <button type="button" class="btn">Next</button>
+    </div>
+
+    <div class="step" id="step4">
+        <h2>User Info</h2>
+        <input type="text" name="User_name" placeholder="Username">
+        <input type="password" name="User_password" placeholder="Password">
+        <button type="submit">Submit</button>
+    </div>
+
+</form>
+<script src="./script.js"></script>
+</body>
+</html>
